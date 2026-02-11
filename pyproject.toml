@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "archi-mcp"
+name = "iflow-mcp_entira-archi-mcp"
 version = "1.0.2"
 description = "MCP server for generating PlantUML ArchiMate diagrams with comprehensive enterprise architecture modeling support"
 authors = [
